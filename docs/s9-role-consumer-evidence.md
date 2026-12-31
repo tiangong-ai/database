@@ -274,7 +274,7 @@ postgres is a superuser on hosted Supabase.
 ### Edge consumers and evidence limits
 
 The same project reports 18 active Edge Functions. Relevant query versions:
-edu 144, ESG 155, SCI 141, course 12, standard 97, patent/report 129,
+edu 144, ESG 155, SCI 141, course 12, standard 97, report 129,
 textbook 51, internal 65, Green Deal 19, SCI-fast 14. Other enabled names include
 internet_search, question_generation, kg_generate, info_extract,
 synology-file-manager and two auth-bench-68 functions. No handler was invoked,

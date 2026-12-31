@@ -95,7 +95,7 @@ upgrade was needed; the repository's pinned Supabase CLI 2.120.0 was used.
 
 ## Remaining consumer mapping
 
-Additional local Edge source was reviewed for patent/report/textbook/internal/
+Additional local Edge source was reviewed for report/textbook/internal/
 Green Deal search and question_generation/kg_generate/info_extract. These use
 publishable-client Auth/session validation (search variants have the existing
 email cache); their inspected active handlers have no direct calls to the 18
