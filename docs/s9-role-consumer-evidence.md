@@ -280,6 +280,11 @@ internet_search, question_generation, kg_generate, info_extract,
 synology-file-manager and two auth-bench-68 functions. No handler was invoked,
 secret read, function body downloaded or deployment modified.
 
+> **2026-12-31 retirement note:** The October 15 deployment inventory above (18
+> active Edge Functions, including `patent_search` version 129) is preserved as
+> historical S9 evidence. Internal KB `patent_search` was subsequently deleted
+> from hosted Supabase and removed in `tiangong-ai/edge-functions#90`.
+
 Version and bundle digest metadata establishes enabled deployment inventory,
 not an exact source-commit or runtime key-role binding. Existing source/harness
 proof covers the stated subset only; unreviewed enabled endpoints and the two

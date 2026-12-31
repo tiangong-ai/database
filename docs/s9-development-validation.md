@@ -103,6 +103,11 @@ restricted worker/helper RPCs or 23 narrowed table writes. The shared function
 logger writes to OpenSearch, not these public tables. This is source impact
 analysis, not additional handler execution or proof of deployed credentials.
 
+> **2026-12-31 retirement note:** The October 15 source-review list above is
+> preserved as historical S9 qualification evidence. Internal KB `patent_search`
+> and its backing OpenSearch/Pinecone data were subsequently retired and removed
+> on 2026-12-31 (`tiangong-ai/edge-functions#90`, `tiangong-ai/mcp-server#27`).
+
 The five entrypoints absent from this checkout have now had their deployed
 bundles reviewed read-only; see the dated supplement in
 [consumer evidence](s9-role-consumer-evidence.md#deployed-edge-source-supplement-2026-10-15).

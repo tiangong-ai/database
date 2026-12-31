@@ -14,8 +14,8 @@ checkPaths:
   - scripts/**
   - tests/**
   - docs/**
-lastReviewedAt: 2026-11-14
-lastReviewedCommit: 70e904ceab16ef1317dae5bc790a953729331151
+lastReviewedAt: 2026-12-31
+lastReviewedCommit: 13c57a844149894f518fb0338cbef15acee73788
 ---
 
 # Tiangong AI Database Contract
