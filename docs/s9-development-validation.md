@@ -95,13 +95,18 @@ upgrade was needed; the repository's pinned Supabase CLI 2.120.0 was used.
 
 ## Remaining consumer mapping
 
-Additional local Edge source was reviewed for report/textbook/internal/
+Additional local Edge source was reviewed for patent/report/textbook/internal/
 Green Deal search and question_generation/kg_generate/info_extract. These use
 publishable-client Auth/session validation (search variants have the existing
 email cache); their inspected active handlers have no direct calls to the 18
 restricted worker/helper RPCs or 23 narrowed table writes. The shared function
 logger writes to OpenSearch, not these public tables. This is source impact
 analysis, not additional handler execution or proof of deployed credentials.
+
+> **2026-12-31 retirement note:** The October 15 source-review list above is
+> preserved as historical S9 qualification evidence. Internal KB `patent_search`
+> and its backing OpenSearch/Pinecone data were subsequently retired and removed
+> on 2026-12-31 (`tiangong-ai/edge-functions#90`, `tiangong-ai/mcp-server#27`).
 
 The five entrypoints absent from this checkout have now had their deployed
 bundles reviewed read-only; see the dated supplement in
